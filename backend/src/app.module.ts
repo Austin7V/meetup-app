@@ -6,6 +6,8 @@ import { createObserveModule } from "@nestjs/observe";
 
 import { AppController } from "./app.controller.js";
 import { AppService } from "./app.service.js";
+import { User } from "./users/user.entity.js";
+import { AuthIdentity } from "./auth/entities/auth-identity.entity.js";
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -32,7 +34,7 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
         // RU: Пока сущностей нет — добавим их позже.
         // DE: Entities werden später hinzugefügt.
-        entities: [],
+        entities: [User, AuthIdentity],
 
         // RU: Структуру базы меняем только через миграции.
         // DE: Datenbankschema wird nur über Migrationen geändert.

@@ -5,11 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ed719868-cf90-46ec-800e-a7386b3437a1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/backend/src/database/data-source.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/backend/src/users/user.entity.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/compose.dev.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/auth/entities/auth-identity.entity.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/database/data-source.ts" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/database/data-source.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -68,15 +67,15 @@
       <entry key="S30" value="1.0" />
       <entry key="S60" value="1.0" />
       <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.000000000251115" />
-      <entry key="M10" value="1.0000272420990186" />
-      <entry key="M15" value="1.0013055677526455" />
-      <entry key="M30" value="1.0645651368105633" />
-      <entry key="H1" value="1.497489404200141" />
-      <entry key="H2" value="2.499066088299904" />
-      <entry key="H4" value="3.6982940860484197" />
-      <entry key="D1" value="8.242864753244051" />
-      <entry key="W1" value="18.97379729189453" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0000000000000808" />
+      <entry key="H1" value="1.000000412842855" />
+      <entry key="H2" value="1.0013121643931608" />
+      <entry key="H4" value="1.0847435584993703" />
+      <entry key="D1" value="5.393011933884929" />
+      <entry key="W1" value="18.34239778364001" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -98,23 +97,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726549474122855" />
-      <entry key="MS500" value="0.9944701686732144" />
-      <entry key="S2" value="0.9986146661010289" />
-      <entry key="S5" value="0.9994456359721023" />
-      <entry key="S10" value="0.9997227795604651" />
-      <entry key="S30" value="0.9999075846464872" />
-      <entry key="S60" value="0.9999537912556196" />
-      <entry key="M2" value="0.9999768953608976" />
-      <entry key="M5" value="0.9999907583313742" />
-      <entry key="M10" value="1.0000226185744023" />
-      <entry key="M15" value="1.001302399525454" />
-      <entry key="M30" value="1.0645605645833627" />
-      <entry key="H1" value="1.4974675277631044" />
-      <entry key="H2" value="2.499018146498215" />
-      <entry key="H4" value="3.698241488143595" />
-      <entry key="D1" value="8.242825727869075" />
-      <entry key="W1" value="18.973779219134478" />
+      <entry key="MS100" value="0.17555560946724963" />
+      <entry key="MS500" value="0.7061272021923775" />
+      <entry key="S2" value="0.9166862888869245" />
+      <entry key="S5" value="0.9658024309975581" />
+      <entry key="S10" value="0.9827524769735043" />
+      <entry key="S30" value="0.994217452251374" />
+      <entry key="S60" value="0.9971045342647751" />
+      <entry key="M2" value="0.9985512176472346" />
+      <entry key="M5" value="0.9994202349876529" />
+      <entry key="M10" value="0.9997100754657087" />
+      <entry key="M15" value="0.9998067076363537" />
+      <entry key="M30" value="0.9999033491475641" />
+      <entry key="H1" value="0.9999520862428357" />
+      <entry key="H2" value="1.0012879756318136" />
+      <entry key="H4" value="1.0847302713914688" />
+      <entry key="D1" value="5.3929891217647405" />
+      <entry key="W1" value="18.342380977141538" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -155,6 +154,11 @@
     &quot;ts.external.directory.path&quot;: &quot;/Users/sergey/.nvm/versions/node/v24.15.0/lib/node_modules/typescript/lib&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/src" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="meetup-app" />
