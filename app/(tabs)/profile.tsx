@@ -1,10 +1,8 @@
 
-import { View, Text } from "react-native";
+import ProfileScreen from "../../src/screens/ProfileScreen";
 
+// RU: Показываем настоящий экран профиля во вкладке Profile.
+// DE: Zeigt den echten Profilbildschirm im Profile-Tab.
 export default function ProfileTabScreen() {
-    return (
-        <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
-            <Text>👤 Мой профиль</Text>
-        </View>
-    );
+    return <ProfileScreen />;
 }
